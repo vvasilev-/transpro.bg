@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Contacts
+   ========================================================================== */
+
+.c-contacts {
+    padding-block-start: 46px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.c-contacts__button {
+    padding: 8px 18px;
+    appearance: none;
+    border: none;
+    margin: 0;
+    font-size: 18px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #fff;
+    border-radius: 99px;
+}
+
+.c-contacts__button:hover {
+    text-decoration: none;
+}
+
+.c-contacts__button--viber {
+    background-color: #7360F2;
+}
+
+.c-contacts__button--whatsapp {
+    background-color: #25D366;
+}
+
+.c-contacts__button-icon {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    display: block;
+}
+
+@media (max-width: 574px) {
+	.c-contacts {
+        padding: 32px 0 12px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .c-contacts__button {
+        display: flex;
+        width: 90%;
+        max-width: 90%;
+        padding: 4px 12px;
+        font-size: 16px;
+    }
+}

@@ -24,7 +24,7 @@ links.forEach(link => link.addEventListener('click', (e) => {
 /**
  * The main navigation functionality.
  */
-document.querySelectorAll('.js-jump').forEach(link => link.addEventListener('click', (e) => {
+document.querySelectorAll('.js-scroll-to').forEach(link => link.addEventListener('click', (e) => {
 	e.preventDefault();
 
 	const selector = link.getAttribute('href');
